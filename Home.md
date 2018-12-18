@@ -2,7 +2,7 @@
 **Basic Info of this project:**
 
 **Lab Location:**
-**OHSU-Waterfront campus, Robertson Life Sciences Building (RLSB), 4th floor, (4N097)
+OHSU-Waterfront campus, Robertson Life Sciences Building (RLSB), 4th floor, (4N097)
 
 **The microscope**: Zeiss AxioImager M2 upright.
 https://www.zeiss.com/microscopy/us/products/light-microscopes/axio-imager-2-for-biology.html
