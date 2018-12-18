@@ -4,10 +4,10 @@
 **Lab Location:**
 **OHSU-Waterfront campus, Robertson Life Sciences Building (RLSB), 4th floor, (4N097)
 
-**The microscope:** Zeiss AxioImager M2 upright.
+**The microscope**: Zeiss AxioImager M2 upright.
 https://www.zeiss.com/microscopy/us/products/light-microscopes/axio-imager-2-for-biology.html
  
-**The connected PC**:Dell precision T3500, with Xeon R CPU 3530@2.8 GZ, 2 GB RAM.
+**The connected PC**: Dell precision T3500, with Xeon R CPU 3530@2.8 GZ, 2 GB RAM.
 OS is Windows XP professional service pack 3;  x32 bit version.
  
 **There is a XY stage**: Marshauser Wetxiar GmbH & Co KG
