@@ -1,5 +1,5 @@
 
-**Basic Info of this project:**
+**Basic Info:**
 
 **Lab Location:**
 OHSU-Waterfront campus, Robertson Life Sciences Building (RLSB), 4th floor, (4N097)
